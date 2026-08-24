@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Atividade prática de HTML e CSS com quatro experimentos.">
+  <title>Experimentos de HTML e CSS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <nav class="navigation" aria-label="Navegação principal">
+      <a class="logo" href="#inicio">HTML &amp; CSS</a>
+      <ul class="nav-list">
+        <li><a href="#experimento-1">Experimento 1</a></li>
+        <li><a href="#experimento-2">Experimento 2</a></li>
+        <li><a href="#experimento-3">Experimento 3</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">Atividade prática</span>
+        <h1>Minha primeira folha de estilos</h1>
+        <p>Uma página para praticar estrutura semântica, Box Model, cartões e formulários usando somente HTML e CSS.</p>
+        <a class="button" href="#experimento-1">Ver experimentos</a>
+      </div>
+      <img
+        class="hero-image"
+        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 480'%3E%3Crect width='640' height='480' rx='50' fill='%23dbeafe'/%3E%3Crect x='92' y='70' width='456' height='330' rx='24' fill='%231e293b'/%3E%3Crect x='118' y='98' width='404' height='246' rx='10' fill='%23f8fafc'/%3E%3Ccircle cx='146' cy='125' r='8' fill='%23fb7185'/%3E%3Ccircle cx='171' cy='125' r='8' fill='%23fbbf24'/%3E%3Ccircle cx='196' cy='125' r='8' fill='%2334d399'/%3E%3Cpath d='M155 186l-38 35 38 35M485 186l38 35-38 35' fill='none' stroke='%237c3aed' stroke-width='16' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M350 170l-60 110' stroke='%230ea5e9' stroke-width='16' stroke-linecap='round'/%3E%3Cpath d='M230 376h180' stroke='%231e293b' stroke-width='28' stroke-linecap='round'/%3E%3C/svg%3E"
+        alt="Ilustração de uma tela com símbolos de código">
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="experimento-1">
+      <div class="section-heading">
+        <span class="section-number">01</span>
+        <div>
+          <h2>Estilos básicos</h2>
+          <p>Este primeiro experimento demonstra cores, fontes, tamanhos e espaçamentos aplicados por uma folha de estilos externa.</p>
+        </div>
+      </div>
+
+      <div class="text-grid">
+        <article>
+          <h2>O que é HTML?</h2>
+          <p>HTML organiza o conteúdo da página por meio de elementos como títulos, parágrafos, imagens, links e listas.</p>
+        </article>
+        <article>
+          <h2>O que é CSS?</h2>
+          <p>CSS controla a aparência dos elementos, permitindo definir cores, tipografia, dimensões, alinhamento e efeitos visuais.</p>
+        </article>
+      </div>
+      <p class="highlight-text">Quando HTML e CSS trabalham juntos, conteúdo e apresentação ficam organizados, acessíveis e fáceis de manter.</p>
+    </section>
+
+    <section class="section section-alt" id="experimento-2">
+      <div class="section-heading">
+        <span class="section-number">02</span>
+        <div>
+          <h2>Explorando o Box Model</h2>
+          <p>Marque a opção abaixo e observe como a largura total das três caixas muda.</p>
+        </div>
+      </div>
+
+      <input class="box-toggle" type="checkbox" id="border-box">
+      <label class="toggle-label" for="border-box">
+        <span class="toggle-control" aria-hidden="true"></span>
+        Ativar <code>box-sizing: border-box</code>
+      </label>
+
+      <div class="box-demo">
+        <div class="demo-box box-one">Caixa 1</div>
+        <div class="demo-box box-two">Caixa 2</div>
+        <div class="demo-box box-three">Caixa 3</div>
+      </div>
+
+      <aside class="devtools-tip">
+        <strong>Dica para o DevTools:</strong> clique com o botão direito em uma caixa, escolha “Inspecionar” e procure o diagrama de margin, border, padding e content.
+      </aside>
+    </section>
+
+    <section class="section" id="experimento-3">
+      <div class="section-heading">
+        <span class="section-number">03</span>
+        <div>
+          <h2>Cartão de perfil</h2>
+          <p>Um componente que combina imagem, conteúdo, borda, margens, padding e cantos arredondados.</p>
+        </div>
+      </div>
+
+      <article class="profile-card">
+        <img
+          class="profile-photo"
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect width='300' height='300' fill='%23ddd6fe'/%3E%3Ccircle cx='150' cy='112' r='60' fill='%237c3aed'/%3E%3Cpath d='M42 286c8-76 48-118 108-118s100 42 108 118' fill='%237c3aed'/%3E%3Ccircle cx='129' cy='103' r='7' fill='%23fff'/%3E%3Ccircle cx='171' cy='103' r='7' fill='%23fff'/%3E%3Cpath d='M126 132q24 20 48 0' fill='none' stroke='%23fff' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E"
+          alt="Avatar ilustrado de uma pessoa sorrindo">
+        <div class="profile-content">
+          <span class="profile-role">Estudante front-end</span>
+          <h3>Ana Souza</h3>
+          <p>Apaixonada por tecnologia, criatividade e pela construção de experiências simples para a web.</p>
+          <a class="button button-small" href="#contato">Entrar em contato</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="section section-alt" id="experimento-4">
+      <div class="section-heading">
+        <span class="section-number">04</span>
+        <div>
+          <h2>Mini site completo</h2>
+          <p>Os recursos praticados foram reunidos nesta página responsiva.</p>
+        </div>
+      </div>
+
+      <div class="features">
+        <article class="feature-card">
+          <span>01</span>
+          <h3>Estrutura</h3>
+          <ul>
+            <li>Tags semânticas</li>
+            <li>Imagens acessíveis</li>
+            <li>Listas e links</li>
+          </ul>
+        </article>
+        <article class="feature-card">
+          <span>02</span>
+          <h3>Estilo</h3>
+          <ul>
+            <li>Folha CSS externa</li>
+            <li>Cores personalizadas</li>
+            <li>Box Model e display</li>
+          </ul>
+        </article>
+        <article class="feature-card">
+          <span>03</span>
+          <h3>Interação</h3>
+          <ul>
+            <li>Efeitos de hover</li>
+            <li>Formulário</li>
+            <li>Layout responsivo</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contato">
+      <div class="contact-intro">
+        <span class="eyebrow">Vamos conversar?</span>
+        <h2>Formulário de contato</h2>
+        <p>Preencha os campos para praticar os elementos de formulário. O envio é apenas demonstrativo.</p>
+      </div>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="assunto">Assunto</label>
+          <select id="assunto" name="assunto">
+            <option value="duvida">Dúvida</option>
+            <option value="sugestao">Sugestão</option>
+            <option value="feedback">Feedback</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem" required></textarea>
+        </div>
+        <button class="button" type="submit">Enviar mensagem</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Atividade prática de HTML e CSS.</p>
+    <a href="#inicio">Voltar ao início ↑</a>
+  </footer>
+</body>
+</html>

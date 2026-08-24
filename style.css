@@ -1,0 +1,545 @@
+/* ==================== Variáveis e estilos gerais ==================== */
+:root {
+  --primary: #7c3aed;
+  --primary-dark: #5b21b6;
+  --secondary: #0ea5e9;
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --surface-alt: #f1f5f9;
+  --text: #1e293b;
+  --muted: #64748b;
+  --border: #cbd5e1;
+  --radius: 18px;
+  --shadow: 0 18px 45px rgba(30, 41, 59, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.65;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+/* ==================== Cabeçalho e navegação ==================== */
+.site-header {
+  padding: 0 6% 80px;
+  background: linear-gradient(135deg, #ede9fe 0%, #f0f9ff 55%, #ffffff 100%);
+}
+
+.navigation {
+  width: min(1120px, 100%);
+  min-height: 76px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.logo {
+  color: var(--primary-dark);
+  font-size: 1.15rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.nav-list {
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-list a {
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-list a:hover {
+  color: var(--primary);
+}
+
+.hero {
+  width: min(1120px, 100%);
+  margin: 60px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px;
+}
+
+.hero-content {
+  max-width: 610px;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin-bottom: 22px;
+  color: var(--primary-dark);
+  font-size: clamp(2.5rem, 6vw, 4.7rem);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.hero-content p {
+  max-width: 590px;
+  margin-bottom: 30px;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.hero-image {
+  width: min(440px, 42%);
+  border: 8px solid rgba(255, 255, 255, 0.8);
+  border-radius: 32px;
+  box-shadow: var(--shadow);
+}
+
+.button {
+  display: inline-block;
+  padding: 13px 22px;
+  border: 0;
+  border-radius: 10px;
+  background-color: var(--primary);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.button:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+/* ==================== Seções e experimento 1 ==================== */
+.section {
+  padding: 90px max(6%, calc((100% - 1120px) / 2));
+}
+
+.section-alt {
+  background-color: var(--surface-alt);
+}
+
+.section-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  margin-bottom: 45px;
+}
+
+.section-heading h2,
+.contact-intro h2 {
+  margin-bottom: 8px;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  line-height: 1.2;
+}
+
+.section-heading p,
+.contact-intro p {
+  max-width: 680px;
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.section-number {
+  flex: 0 0 auto;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background-color: #ede9fe;
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.text-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.text-grid article,
+.highlight-text {
+  padding: 26px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.text-grid h2 {
+  margin-bottom: 10px;
+  color: var(--primary-dark);
+  font-size: 1.35rem;
+}
+
+.text-grid p,
+.highlight-text {
+  color: var(--muted);
+}
+
+.highlight-text {
+  margin: 24px 0 0;
+  border-left: 5px solid var(--secondary);
+}
+
+/* ==================== Experimento 2: Box Model ==================== */
+.box-toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+}
+
+.toggle-label {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  gap: 12px;
+  margin-bottom: 35px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.toggle-control {
+  position: relative;
+  width: 48px;
+  height: 26px;
+  border-radius: 20px;
+  background: #94a3b8;
+  transition: background-color 0.2s ease;
+}
+
+.toggle-control::after {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ffffff;
+  content: "";
+  transition: transform 0.2s ease;
+}
+
+.box-toggle:focus-visible + .toggle-label {
+  outline: 3px solid rgba(14, 165, 233, 0.35);
+  outline-offset: 5px;
+}
+
+.box-toggle:checked + .toggle-label .toggle-control {
+  background-color: var(--primary);
+}
+
+.box-toggle:checked + .toggle-label .toggle-control::after {
+  transform: translateX(22px);
+}
+
+.box-demo {
+  width: 100%;
+  overflow-x: auto;
+  padding: 5px 0;
+}
+
+.demo-box {
+  /* Começa em content-box para permitir a comparação do exercício. */
+  box-sizing: content-box;
+  width: 300px;
+  height: 120px;
+  margin-bottom: 30px;
+  padding: 20px;
+  border: 2px solid #334155;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.box-one {
+  background-color: #7c3aed;
+}
+
+.box-two {
+  background-color: #0284c7;
+}
+
+.box-three {
+  background-color: #059669;
+}
+
+.box-toggle:checked ~ .box-demo .demo-box {
+  box-sizing: border-box;
+}
+
+.devtools-tip {
+  max-width: 700px;
+  padding: 18px 20px;
+  border-left: 4px solid #f59e0b;
+  border-radius: 8px;
+  background-color: #fffbeb;
+  color: #78350f;
+}
+
+/* ==================== Experimento 3: cartão ==================== */
+.profile-card {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background-color: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.profile-photo {
+  width: 180px;
+  height: 180px;
+  flex: 0 0 auto;
+  border: 6px solid #ede9fe;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-role {
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.profile-content h3 {
+  margin: 5px 0 8px;
+  font-size: 1.8rem;
+}
+
+.profile-content p {
+  margin-bottom: 22px;
+  color: var(--muted);
+}
+
+.button-small {
+  padding: 10px 16px;
+  font-size: 0.9rem;
+}
+
+/* ==================== Experimento 4: recursos ==================== */
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.feature-card {
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--surface);
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+  border-color: #a78bfa;
+  box-shadow: var(--shadow);
+  transform: translateY(-5px);
+}
+
+.feature-card > span {
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.feature-card h3 {
+  margin: 10px 0 14px;
+  font-size: 1.3rem;
+}
+
+.feature-card ul {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--muted);
+}
+
+/* ==================== Formulário de contato ==================== */
+.contact-section {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: start;
+  gap: 70px;
+}
+
+.contact-form {
+  padding: 32px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background-color: #ffffff;
+  color: var(--text);
+  font: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field textarea {
+  resize: vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.14);
+  outline: none;
+}
+
+/* ==================== Rodapé ==================== */
+.site-footer {
+  padding: 28px 6%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  background-color: #1e293b;
+  color: #cbd5e1;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.site-footer a {
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: #c4b5fd;
+}
+
+/* ==================== Responsividade ==================== */
+@media (max-width: 800px) {
+  .nav-list {
+    display: none;
+  }
+
+  .hero {
+    margin-top: 40px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-image {
+    width: min(500px, 100%);
+  }
+
+  .text-grid,
+  .features,
+  .contact-section {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-section {
+    gap: 35px;
+  }
+}
+
+@media (max-width: 560px) {
+  .site-header {
+    padding-bottom: 55px;
+  }
+
+  .section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .section-heading,
+  .profile-card,
+  .site-footer {
+    flex-direction: column;
+  }
+
+  .profile-card {
+    align-items: flex-start;
+  }
+
+  .profile-photo {
+    width: 140px;
+    height: 140px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
